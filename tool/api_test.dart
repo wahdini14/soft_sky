@@ -1,4 +1,5 @@
-﻿import 'package:soft_sky/core/utils/weather_code.dart';
+﻿// ignore_for_file: avoid_print
+import 'package:soft_sky/core/utils/weather_code.dart';
 import 'package:soft_sky/data/services/weather_service.dart';
 
 Future<void> main() async {
@@ -20,3 +21,4 @@ Future<void> main() async {
   print('Hourly: ${w.hours.length} item, Daily: ${w.days.length} item');
   print('Sunrise ${w.today.sunrise}  Sunset ${w.today.sunset}');
 }
+
